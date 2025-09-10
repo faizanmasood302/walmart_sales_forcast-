@@ -1,0 +1,23 @@
+# Large data files
+data/train.csv
+data/test.csv
+data/features.csv
+data/stores.csv
+
+# Model files
+Notebook/*.pkl
+Notebook/*.npy
+Notebook/validation_data.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
